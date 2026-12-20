@@ -14,6 +14,7 @@ All rights reserved.
 
 Used under the [Unsplash License](https://unsplash.com/license). Each photo belongs to its photographer, shown on its Unsplash page.
 
+- `city/ae_dubai.webp`: https://unsplash.com/photos/VbDjv8-8ibc
 - `city/au_sydney.webp`: https://unsplash.com/photos/Qoa0_qlwEOs
 - `city/cn_shanghai.webp`: https://unsplash.com/photos/R73UAJIOF-I
 - `city/de_berlin.webp`: https://unsplash.com/photos/1uWanmgkd5g
