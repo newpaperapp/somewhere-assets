@@ -2,4 +2,4 @@
 
 Image assets for the Somewhere app.
 
-All photos © NP. Not licensed for reuse.
+© 2026 엔피(NP). All rights reserved.
