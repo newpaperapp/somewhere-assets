@@ -2,4 +2,4 @@
 
 Image assets for the Somewhere app.
 
-All photos © Newpaper. Not licensed for reuse.
+All photos © NP. Not licensed for reuse.
