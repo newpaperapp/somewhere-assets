@@ -37,9 +37,11 @@ Used under the [Unsplash License](https://unsplash.com/license). Each photo belo
 - `city/it_florence.webp`: https://unsplash.com/photos/TWqEt_jwW2s
 - `city/it_rome.webp`: https://unsplash.com/photos/pPW7xe6v4eE
 - `city/it_venice.webp`: https://unsplash.com/photos/zunQwMy5B6M
+- `city/jp_hokkaido.webp`: https://unsplash.com/photos/zYtWF7I9sbM
+- `city/jp_ishigaki.webp`: https://unsplash.com/photos/uvNQOFjqjns
 - `city/jp_kyoto.webp`: https://unsplash.com/photos/4Q-Rbu8Ipcg
 - `city/jp_nagoya.webp`: https://unsplash.com/photos/8Zq_cYOJ4ZU
-- `city/jp_okinawa.webp`: https://unsplash.com/photos/uvNQOFjqjns
+- `city/jp_okinawa.webp`: https://unsplash.com/photos/yxaT96-eDT8
 - `city/jp_osaka.webp`: https://unsplash.com/photos/BZ9aSxEJXcc
 - `city/jp_sapporo.webp`: https://unsplash.com/photos/zYtWF7I9sbM
 - `city/jp_tokyo.webp`: https://unsplash.com/photos/IocJwyqRv3M
