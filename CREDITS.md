@@ -1,5 +1,11 @@
 # Credits
 
+## Magnets by 엔피(NP)
+
+All rights reserved.
+
+- Every file in `magnet/`: the front of a country's magnet (`<country code>.webp`) and its back (`<country code>_back.webp`)
+
 ## Photos by 엔피(NP)
 
 All rights reserved.
